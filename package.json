@@ -1,0 +1,20 @@
+{
+  "name": "park-lighting-fog-example",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^8.54.3",
+    "@babylonjs/loaders": "^8.56.2",
+    "lil-gui": "^0.20.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "vite": "^5.2.0"
+  }
+}
